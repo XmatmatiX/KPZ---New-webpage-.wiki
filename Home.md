@@ -1,4 +1,4 @@
-Welcome to the KPZ---New-webpage- wiki!
+Welcome to the KPZ webpage wiki!
 
 [Documentation - Overleaf](https://www.overleaf.com/2846175322frkxxkyykfzg#3c1226)
 
