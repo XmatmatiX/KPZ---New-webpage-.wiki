@@ -9,3 +9,5 @@ Welcome to the KPZ webpage wiki!
 [Kod Szymona Datko](https://github.com/sdatko/pwr-kpz-topics-list)
 
 [Strona do zgłaszania grup na Konferencję](https://archiwum-eportal.pwr.edu.pl/eportal_2022_2023/user/index.php?id=6065)
+
+[Formularz zgłoszeniowy](https://forms.gle/7AoG6SzVgpVoZtCD6)
