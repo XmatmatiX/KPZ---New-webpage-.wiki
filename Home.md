@@ -4,3 +4,8 @@ Welcome to the KPZ webpage wiki!
 
 [Discord](https://discord.gg/hDrvt9Ap)
 
+[KPZ](https://kpz.pwr.edu.pl/tematy-od-firm-2024/)
+
+[Kod Szymona Datko](https://github.com/sdatko/pwr-kpz-topics-list)
+
+[Strona do zgłaszania grup na Konferencję](https://archiwum-eportal.pwr.edu.pl/eportal_2022_2023/user/index.php?id=6065)
