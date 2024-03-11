@@ -10,6 +10,6 @@ Welcome to the KPZ webpage wiki!
 
 [Strona do zgłaszania grup na Konferencję](https://archiwum-eportal.pwr.edu.pl/eportal_2022_2023/user/index.php?id=6065)
 
-[Formularz zgłoszeniowy](https://forms.gle/7AoG6SzVgpVoZtCD6)
+[Formularz zgłoszeniowy](https://docs.google.com/forms/d/e/1FAIpQLScZRQzbqMDRkeDSOOL8DlLcNEwi8-5YEiIGuOLrPMnAM1rp9w/viewform?usp=sharing)
 
 [Dysk (notatki)](https://drive.google.com/drive/u/1/folders/0AK84ntXsUPNmUk9PVA)
