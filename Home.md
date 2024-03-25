@@ -13,3 +13,5 @@ Welcome to the KPZ webpage wiki!
 [Formularz zgłoszeniowy](https://docs.google.com/forms/d/e/1FAIpQLScZRQzbqMDRkeDSOOL8DlLcNEwi8-5YEiIGuOLrPMnAM1rp9w/viewform?usp=sharing)
 
 [Dysk (notatki)](https://drive.google.com/drive/u/1/folders/0AK84ntXsUPNmUk9PVA)
+
+[Figma](https://www.figma.com/team_invite/redeem/nppEUgBBcdW41wHGbpU2u9)
